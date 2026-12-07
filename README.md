@@ -396,6 +396,7 @@
 - [Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) -  macOS command line tools for developers.
 - [Mocker](https://github.com/us/mocker) - Docker-compatible container CLI for macOS, built on Apple's Containerization framework. [![Open-Source Software][OSS Icon]](https://github.com/us/mocker) ![Freeware][Freeware Icon]
 - [mas](https://github.com/mas-cli/mas) - A CLI for the Mac App Store. [![Open-Source Software][OSS Icon]](https://github.com/mas-cli/mas) ![Freeware][Freeware Icon]
+- [Podcast to Notion Skill](https://github.com/JinghaoZhao/podcast-to-notion-skill) - Local-first Apple Silicon podcast diarization and ASR CLI & AI agent skill (Senko CoreML + MLX Qwen3-ASR, zero API keys) with structured bilingual Notion MCP sync. [![Open-Source Software][OSS Icon]](https://github.com/JinghaoZhao/podcast-to-notion-skill) ![Freeware][Freeware Icon]
 - [quokka](https://github.com/dutradotdev/quokka) - Inspect and clean a USB-connected iPhone from the terminal. No jailbreak required. [![Open-Source Software][OSS Icon]](https://github.com/dutradotdev/quokka) ![Freeware][Freeware Icon]
 
 ## macOS Utilities
